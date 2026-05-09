@@ -1,0 +1,11 @@
+<h1>Tasks</h1>
+<a href='/create/'>Create</a>
+<ul>
+{% for t in tasks %}
+<li>
+{{ t.title }} - {{ t.is_completed }}
+<a href='/complete/{{t.id}}/'>done</a>
+<a href='/delete/{{t.id}}/'>delete</a>
+</li>
+{% endfor %}
+</ul>
